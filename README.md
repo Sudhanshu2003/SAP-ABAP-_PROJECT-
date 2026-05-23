@@ -1,17 +1,14 @@
-# 🧮 Interactive Web Calculator
+# 🧮 Interactive ABAP Selection Screen Calculator
 
-A sleek, responsive, and modern calculator application built using standard core front-end web technologies. It features a clean UI grid with dynamic display rendering updates.
+An enterprise-ready SAP ABAP Classical Report application showcasing interactive procedural processing layouts, event-driven flow logic, and dynamic runtime computations.
 
-## 🚀 Live Visuals & Layout
-The interface is designed with user-centric focus, sporting a dark theme with highlighted operator blocks for high contrast visibility:
+## 🚀 Architectural UI Layout (Screen 500)
+The application dynamically invokes a secondary selection screen runtime interface (`Screen 500`) with functional control matrices:
 
 ```text
-┌─────────────────────────┐
-│                 1,234.5 │ <-- Dynamic Output Display
-├─────────────────────────┤
-│  AC  │  +/- │   %  │   ÷  │ <-- Grid Controls
-│   7  │   8  │   9  │   ×  │
-│   4  │   5  │   6  │   -  │
-│   1  │   2  │   3  │   +  │
-│      0      │   .  │   =  │
-└─────────────────────────┘
+┌────────────────────────────────────────────────────────┐
+│  Inputs:   [ p_inp1 (INT2) ]     [ p_inp2 (INT2) ]      │
+├────────────────────────────────────────────────────────┤
+│                     [ SCREEN 500 ]                     │
+│  [ Add ]     [ Subtract ]    [ Multiply ]    [ Division ]│
+└────────────────────────────────────────────────────────┘
